@@ -1,7 +1,5 @@
 langchain
 langchain-openai
 openai
-fastapi
-uvicorn
-pydantic
+streamlit
 python-dotenv

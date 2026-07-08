@@ -4,8 +4,14 @@
 - Requirement to JSON
 - Flow generation
 - Mermaid diagrams
+- Simple interactive UI
 
 ## Run
 pip install -r requirements.txt
-uvicorn app.main:app --reload
+python -m streamlit run app/main.py
+
+### Windows one-click launch
+Double-click run.bat or run it from PowerShell:
+.
+run.bat
 "# ai-flow-generator" 
